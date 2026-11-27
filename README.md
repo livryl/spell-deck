@@ -1,4 +1,6 @@
 # Spell Deck
+<img width="1914" height="964" alt="image" src="https://github.com/user-attachments/assets/041d9307-116c-4303-b189-c3821535568c" />
+
 ### ★Spell Deck is a browser-based character prompt management tool.
 
 ## ◆Features
